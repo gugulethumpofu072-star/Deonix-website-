@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signal & Form — Digital Studio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          colors: {
+            ink: '#0F0F0F',
+            paper: '#F8F7F4',
+            stone: '#EAE8E3',
+            accent: '#E04F33',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-paper text-ink antialiased selection:bg-ink selection:text-paper">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 bg-paper/90 backdrop-blur-md border-b border-ink/10">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
+      <a href="#" class="font-display text-xl font-bold tracking-tight uppercase">
+        Signal <span class="text-accent">&</span> Form
+      </a>
+      <nav class="hidden md:flex items-center gap-10 text-sm font-medium">
+        <a href="#work" class="hover:text-accent transition-colors">Work</a>
+        <a href="#capabilities" class="hover:text-accent transition-colors">Capabilities</a>
+        <a href="#studio" class="hover:text-accent transition-colors">Studio</a>
+        <a href="#contact" class="px-5 py-2.5 bg-ink text-paper rounded-full hover:bg-accent transition-colors">
+          Start a Project
+        </a>
+      </nav>
+      <a href="#contact" class="md:hidden px-4 py-2 bg-ink text-paper text-xs font-medium rounded-full">
+        Contact
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-7xl mx-auto px-6 md:px-12 pt-20 pb-24 md:pt-28 md:pb-32 border-b border-ink/10">
+    <div class="max-w-4xl">
+      <p class="text-xs font-semibold uppercase tracking-widest text-accent mb-6">
+        Digital Product & Brand Architecture
+      </p>
+      <h1 class="font-display text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[1.05] mb-8">
+        Clarity in every signal. Intention in every form.
+      </h1>
+      <p class="text-lg md:text-xl text-ink/70 max-w-2xl leading-relaxed mb-10">
+        We partner with ambitious founders and cultural institutions to design high-conviction digital products, design systems, and web experiences built to endure.
+      </p>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="#work" class="px-7 py-3.5 bg-ink text-paper font-medium rounded-full hover:bg-accent transition-colors">
+          Explore Selected Work
+        </a>
+        <a href="#capabilities" class="px-7 py-3.5 border border-ink/20 font-medium rounded-full hover:border-ink transition-colors">
+          Our Capabilities
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected Work -->
+  <section id="work" class="max-w-7xl mx-auto px-6 md:px-12 py-24 border-b border-ink/10">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-widest text-ink/50">01 / Selected Work</span>
+        <h2 class="font-display text-3xl md:text-4xl font-bold mt-2">Recent Systems & Launches</h2>
+      </div>
+      <p class="text-sm text-ink/60 max-w-md">
+        A focused selection of brand identities, interactive platforms, and scalable design systems shipped over the past year.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-10">
+      <!-- Project 1 -->
+      <article class="group">
+        <div class="aspect-[4/3] bg-stone rounded-2xl overflow-hidden mb-5 border border-ink/10 flex items-center justify-center p-10 transition-transform duration-300 group-hover:-translate-y-1">
+          <div class="w-full h-full rounded-xl bg-ink text-paper p-8 flex flex-col justify-between">
+            <span class="text-xs uppercase tracking-widest text-accent">Fintech Infrastructure</span>
+            <div>
+              <p class="font-display text-3xl font-bold">Kinetix Ledger</p>
+              <p class="text-sm text-paper/60 mt-1">Real-time treasury & liquidity OS</p>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between">
+          <div>
+            <h3 class="font-display text-xl font-bold">Kinetix Financial</h3>
+            <p class="text-sm text-ink/60 mt-1">Brand Strategy, Product UI, Design System</p>
+          </div>
+          <span class="text-xs font-medium px-3 py-1 rounded-full bg-stone">2026</span>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="group">
+        <div class="aspect-[4/3] bg-stone rounded-2xl overflow-hidden mb-5 border border-ink/10 flex items-center justify-center p-10 transition-transform duration-300 group-hover:-translate-y-1">
+          <div class="w-full h-full rounded-xl bg-[#1E2A26] text-paper p-8 flex flex-col justify-between">
+            <span class="text-xs uppercase tracking-widest text-emerald-300">Climate Telemetry</span>
+            <div>
+              <p class="font-display text-3xl font-bold">Aether Grid</p>
+              <p class="text-sm text-paper/60 mt-1">Distributed microgrid monitoring suite</p>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-center justify-between">
+          <div>
+            <h3 class="font-display text-xl font-bold">Aether Energy</h3>
+            <p class="text-sm text-ink/60 mt-1">Web Platform, Data Visualization, Frontend</p>
+          </div>
+          <span class="text-xs font-medium px-3 py-1 rounded-full bg-stone">2026</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Capabilities -->
+  <section id="capabilities" class="max-w-7xl mx-auto px-6 md:px-12 py-24 border-b border-ink/10">
+    <div class="mb-14">
+      <span class="text-xs font-semibold uppercase tracking-widest text-ink/50">02 / Capabilities</span>
+      <h2 class="font-display text-3xl md:text-4xl font-bold mt-2">Built from strategy to production</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="p-8 rounded-2xl bg-stone/60 border border-ink/10">
+        <span class="font-display text-sm font-bold text-accent">01</span>
+        <h3 class="font-display text-xl font-bold mt-4 mb-3">Brand & Visual Identity</h3>
+        <p class="text-sm text-ink/70 leading-relaxed">
+          Positioning, verbal architecture, typographic systems, and modular visual languages engineered to stand apart in noisy markets.
+        </p>
+      </div>
+
+      <div class="p-8 rounded-2xl bg-stone/60 border border-ink/10">
+        <span class="font-display text-sm font-bold text-accent">02</span>
+        <h3 class="font-display text-xl font-bold mt-4 mb-3">Digital Product & UX</h3>
+        <p class="text-sm text-ink/70 leading-relaxed">
+          End-to-end interface design, interactive prototyping, and multi-brand component libraries documented for seamless engineering handoff.
+        </p>
+      </div>
+
+      <div class="p-8 rounded-2xl bg-stone/60 border border-ink/10">
+        <span class="font-display text-sm font-bold text-accent">03</span>
+        <h3 class="font-display text-xl font-bold mt-4 mb-3">Web Engineering</h3>
+        <p class="text-sm text-ink/70 leading-relaxed">
+          Accessible, sub-second marketing sites and web applications built with modern semantic HTML, CSS, and clean frontend architecture.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Studio Philosophy -->
+  <section id="studio" class="max-w-7xl mx-auto px-6 md:px-12 py-24 border-b border-ink/10">
+    <div class="grid md:grid-cols-12 gap-12 items-start">
+      <div class="md:col-span-5">
+        <span class="text-xs font-semibold uppercase tracking-widest text-ink/50">03 / Studio</span>
+        <h2 class="font-display text-3xl md:text-4xl font-bold mt-2">Small senior teams. Zero handoff friction.</h2>
+      </div>
+      <div class="md:col-span-7 space-y-6 text-ink/75 leading-relaxed">
+        <p>
+          Signal & Form operates as an independent design and engineering practice. Rather than layering account managers between you and the work, you collaborate directly with principal designers and creative technologists from day one.
+        </p>
+        <div class="grid grid-cols-3 gap-6 pt-6 border-t border-ink/10">
+          <div>
+            <p class="font-display text-3xl font-bold text-ink">40+</p>
+            <p class="text-xs text-ink/60 mt-1">Products Shipped</p>
+          </div>
+          <div>
+            <p class="font-display text-3xl font-bold text-ink">99.8%</p>
+            <p class="text-xs text-ink/60 mt-1">Lighthouse Performance</p>
+          </div>
+          <div>
+            <p class="font-display text-3xl font-bold text-ink">6–10w</p>
+            <p class="text-xs text-ink/60 mt-1">Typical Sprint Cycle</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / CTA -->
+  <section id="contact" class="max-w-7xl mx-auto px-6 md:px-12 py-24">
+    <div class="rounded-3xl bg-ink text-paper p-10 md:p-16 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-widest text-accent">04 / Inquire</span>
+        <h2 class="font-display text-3xl md:text-5xl font-bold mt-3 mb-5">
+          Have a project in mind?
+        </h2>
+        <p class="text-paper/70 leading-relaxed mb-6">
+          Tell us about your timeline, goals, and what you're building. We respond to all inquiries within one business day.
+        </p>
+        <p class="text-sm text-paper/60">Direct: <a href="mailto:hello@signalandform.studio" class="underline hover:text-paper">hello@signalandform.studio</a></p>
+      </div>
+
+      <form onsubmit="handleSubmit(event)" class="space-y-4">
+        <div>
+          <label class="block text-xs uppercase tracking-wider text-paper/60 mb-1.5">Name</label>
+          <input type="text" required placeholder="Alex Rivera" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-paper placeholder:text-paper/40 focus:outline-none focus:border-accent" />
+        </div>
+        <div>
+          <label class="block text-xs uppercase tracking-wider text-paper/60 mb-1.5">Work Email</label>
+          <input type="email" required placeholder="alex@company.com" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-paper placeholder:text-paper/40 focus:outline-none focus:border-accent" />
+        </div>
+        <div>
+          <label class="block text-xs uppercase tracking-wider text-paper/60 mb-1.5">Project Brief</label>
+          <textarea rows="3" required placeholder="Scope, timeline, and goals..." class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-paper placeholder:text-paper/40 focus:outline-none focus:border-accent"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3.5 bg-accent text-paper font-medium rounded-full hover:opacity-90 transition-opacity">
+          Send Inquiry
+        </button>
+        <p id="form-status" class="text-xs text-emerald-400 hidden pt-1">
+          Thanks — your inquiry has been recorded. We'll be in touch shortly.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-ink/10 py-10">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink/60">
+      <p class="font-display font-bold text-ink uppercase">Signal & Form Studio</p>
+      <p>© 2026 Signal & Form. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('form-status').classList.remove('hidden');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
