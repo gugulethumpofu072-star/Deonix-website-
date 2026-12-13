@@ -1,246 +1,275 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Signal & Form — Digital Studio</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['Space Grotesk', 'sans-serif'],
-          },
-          colors: {
-            ink: '#0F0F0F',
-            paper: '#F8F7F4',
-            stone: '#EAE8E3',
-            accent: '#E04F33',
-          }
-        }
-      }
-    }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deonix</title>
+<meta name="description" content="Data analysis, web design, graphic design, custom development, social media advertising and data-driven consultancy from one studio.">
+
+<!-- FONTS: swap these families for your own, then update --f-display and --f-body in styles.css.
+     Browse fonts at fonts.google.com, choose a font, and copy the <link> it gives you. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
 </head>
-<body class="bg-paper text-ink antialiased selection:bg-ink selection:text-paper">
+<body>
 
-  <!-- Navigation -->
-  <header class="sticky top-0 z-40 bg-paper/90 backdrop-blur-md border-b border-ink/10">
-    <div class="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
-      <a href="#" class="font-display text-xl font-bold tracking-tight uppercase">
-        Signal <span class="text-accent">&</span> Form
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="#top" aria-label="Deonix, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#FF9F43" stroke-width="6"/><circle cx="20" cy="20" r="7" fill="none" stroke="#E4707E" stroke-width="4"/></svg>
+        <span>Deonix</span>
       </a>
-      <nav class="hidden md:flex items-center gap-10 text-sm font-medium">
-        <a href="#work" class="hover:text-accent transition-colors">Work</a>
-        <a href="#capabilities" class="hover:text-accent transition-colors">Capabilities</a>
-        <a href="#studio" class="hover:text-accent transition-colors">Studio</a>
-        <a href="#contact" class="px-5 py-2.5 bg-ink text-paper rounded-full hover:bg-accent transition-colors">
-          Start a Project
-        </a>
+      <nav class="nav" aria-label="Main">
+        <a class="link" href="#services">Services</a>
+        <a class="link" href="#data">Why data first</a>
+        <a class="link" href="#custom">Custom projects</a>
+        <a class="btn primary" href="#enquire">Start a project <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       </nav>
-      <a href="#contact" class="md:hidden px-4 py-2 bg-ink text-paper text-xs font-medium rounded-full">
-        Contact
-      </a>
     </div>
-  </header>
 
-  <!-- Hero Section -->
-  <section class="max-w-7xl mx-auto px-6 md:px-12 pt-20 pb-24 md:pt-28 md:pb-32 border-b border-ink/10">
-    <div class="max-w-4xl">
-      <p class="text-xs font-semibold uppercase tracking-widest text-accent mb-6">
-        Digital Product & Brand Architecture
-      </p>
-      <h1 class="font-display text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[1.05] mb-8">
-        Clarity in every signal. Intention in every form.
-      </h1>
-      <p class="text-lg md:text-xl text-ink/70 max-w-2xl leading-relaxed mb-10">
-        We partner with ambitious founders and cultural institutions to design high-conviction digital products, design systems, and web experiences built to endure.
-      </p>
-      <div class="flex flex-wrap items-center gap-4">
-        <a href="#work" class="px-7 py-3.5 bg-ink text-paper font-medium rounded-full hover:bg-accent transition-colors">
-          Explore Selected Work
-        </a>
-        <a href="#capabilities" class="px-7 py-3.5 border border-ink/20 font-medium rounded-full hover:border-ink transition-colors">
-          Our Capabilities
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Selected Work -->
-  <section id="work" class="max-w-7xl mx-auto px-6 md:px-12 py-24 border-b border-ink/10">
-    <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-4">
+    <div class="hero-grid" id="top">
       <div>
-        <span class="text-xs font-semibold uppercase tracking-widest text-ink/50">01 / Selected Work</span>
-        <h2 class="font-display text-3xl md:text-4xl font-bold mt-2">Recent Systems & Launches</h2>
-      </div>
-      <p class="text-sm text-ink/60 max-w-md">
-        A focused selection of brand identities, interactive platforms, and scalable design systems shipped over the past year.
-      </p>
-    </div>
-
-    <div class="grid md:grid-cols-2 gap-10">
-      <!-- Project 1 -->
-      <article class="group">
-        <div class="aspect-[4/3] bg-stone rounded-2xl overflow-hidden mb-5 border border-ink/10 flex items-center justify-center p-10 transition-transform duration-300 group-hover:-translate-y-1">
-          <div class="w-full h-full rounded-xl bg-ink text-paper p-8 flex flex-col justify-between">
-            <span class="text-xs uppercase tracking-widest text-accent">Fintech Infrastructure</span>
-            <div>
-              <p class="font-display text-3xl font-bold">Kinetix Ledger</p>
-              <p class="text-sm text-paper/60 mt-1">Real-time treasury & liquidity OS</p>
-            </div>
-          </div>
+        <span class="eyebrow">Digital services studio</span>
+        <h1>Strategy, design and build from one <span class="grad-glow">data-led</span> team.</h1>
+        <p class="lede">We help small and mid-sized businesses with the analysis that shows what to do, the creative work that gets noticed, and the websites and applications that get it done. One studio, one plan, no hand-offs between suppliers.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#enquire">Tell us what you need <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+          <a class="btn ghost" href="#services">See the six services</a>
         </div>
-        <div class="flex items-center justify-between">
-          <div>
-            <h3 class="font-display text-xl font-bold">Kinetix Financial</h3>
-            <p class="text-sm text-ink/60 mt-1">Brand Strategy, Product UI, Design System</p>
-          </div>
-          <span class="text-xs font-medium px-3 py-1 rounded-full bg-stone">2026</span>
-        </div>
-      </article>
-
-      <!-- Project 2 -->
-      <article class="group">
-        <div class="aspect-[4/3] bg-stone rounded-2xl overflow-hidden mb-5 border border-ink/10 flex items-center justify-center p-10 transition-transform duration-300 group-hover:-translate-y-1">
-          <div class="w-full h-full rounded-xl bg-[#1E2A26] text-paper p-8 flex flex-col justify-between">
-            <span class="text-xs uppercase tracking-widest text-emerald-300">Climate Telemetry</span>
-            <div>
-              <p class="font-display text-3xl font-bold">Aether Grid</p>
-              <p class="text-sm text-paper/60 mt-1">Distributed microgrid monitoring suite</p>
-            </div>
-          </div>
-        </div>
-        <div class="flex items-center justify-between">
-          <div>
-            <h3 class="font-display text-xl font-bold">Aether Energy</h3>
-            <p class="text-sm text-ink/60 mt-1">Web Platform, Data Visualization, Frontend</p>
-          </div>
-          <span class="text-xs font-medium px-3 py-1 rounded-full bg-stone">2026</span>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <!-- Capabilities -->
-  <section id="capabilities" class="max-w-7xl mx-auto px-6 md:px-12 py-24 border-b border-ink/10">
-    <div class="mb-14">
-      <span class="text-xs font-semibold uppercase tracking-widest text-ink/50">02 / Capabilities</span>
-      <h2 class="font-display text-3xl md:text-4xl font-bold mt-2">Built from strategy to production</h2>
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="p-8 rounded-2xl bg-stone/60 border border-ink/10">
-        <span class="font-display text-sm font-bold text-accent">01</span>
-        <h3 class="font-display text-xl font-bold mt-4 mb-3">Brand & Visual Identity</h3>
-        <p class="text-sm text-ink/70 leading-relaxed">
-          Positioning, verbal architecture, typographic systems, and modular visual languages engineered to stand apart in noisy markets.
-        </p>
+        <ul class="hero-points">
+          <li>Data analysis</li>
+          <li>Design</li>
+          <li>Custom development</li>
+          <li>Social advertising</li>
+        </ul>
       </div>
 
-      <div class="p-8 rounded-2xl bg-stone/60 border border-ink/10">
-        <span class="font-display text-sm font-bold text-accent">02</span>
-        <h3 class="font-display text-xl font-bold mt-4 mb-3">Digital Product & UX</h3>
-        <p class="text-sm text-ink/70 leading-relaxed">
-          End-to-end interface design, interactive prototyping, and multi-brand component libraries documented for seamless engineering handoff.
-        </p>
-      </div>
-
-      <div class="p-8 rounded-2xl bg-stone/60 border border-ink/10">
-        <span class="font-display text-sm font-bold text-accent">03</span>
-        <h3 class="font-display text-xl font-bold mt-4 mb-3">Web Engineering</h3>
-        <p class="text-sm text-ink/70 leading-relaxed">
-          Accessible, sub-second marketing sites and web applications built with modern semantic HTML, CSS, and clean frontend architecture.
-        </p>
+      <div class="stage" aria-hidden="true">
+        <div class="slab"></div>
+        <span class="ring a"><i></i></span>
+        <div class="hero-card">
+          <span class="tiny">How we work</span>
+          <div class="big"><span class="grad">Analyse.</span><span style="color:#141267">Design.</span><span style="color:#2A2DB0">Build.</span></div>
+          <p>Six services that share one set of numbers, so the creative and the code are both aimed at the right target.</p>
+          <div class="row"><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span> Scroll to see what we do</div>
+        </div>
+        <span class="ring b"><i></i></span>
+        <div class="floater"><span class="dot"></span><div><b>Six services, one team</b><small>From first analysis to launch day</small></div></div>
       </div>
     </div>
-  </section>
+  </div>
+</header>
 
-  <!-- Studio Philosophy -->
-  <section id="studio" class="max-w-7xl mx-auto px-6 md:px-12 py-24 border-b border-ink/10">
-    <div class="grid md:grid-cols-12 gap-12 items-start">
-      <div class="md:col-span-5">
-        <span class="text-xs font-semibold uppercase tracking-widest text-ink/50">03 / Studio</span>
-        <h2 class="font-display text-3xl md:text-4xl font-bold mt-2">Small senior teams. Zero handoff friction.</h2>
+<main>
+<!-- ============ SERVICES ============ -->
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What we do</span>
+      <h2>Six services that work as one project.</h2>
+      <p>Most businesses need three things in order: understand the situation, create the work, then build and promote it. We group our services the same way, so each one makes the next one better.</p>
+    </div>
+
+    <div class="groups">
+      <!-- Understand -->
+      <div class="group g-understand">
+        <header>
+          <span class="tag">Understand</span>
+          <p>Find out what is working and what to do next. This is where every project starts.</p>
+        </header>
+        <div class="items" style="display:contents">
+          <article class="svc">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span>
+            <h3>Data analysis</h3>
+            <p>We clean, join and analyse your sales, website, social and customer data, then explain what it means in plain language.</p>
+            <ul class="chips"><li>Dashboards</li><li>Reporting</li><li>Audience analysis</li></ul>
+          </article>
+          <article class="svc">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span>
+            <h3>Data-driven consultancy</h3>
+            <p>Practical advice based on your own numbers: where to focus, what to stop, and what to build or advertise next.</p>
+            <ul class="chips"><li>Digital strategy</li><li>Audits</li><li>Roadmaps</li></ul>
+          </article>
+        </div>
       </div>
-      <div class="md:col-span-7 space-y-6 text-ink/75 leading-relaxed">
-        <p>
-          Signal & Form operates as an independent design and engineering practice. Rather than layering account managers between you and the work, you collaborate directly with principal designers and creative technologists from day one.
-        </p>
-        <div class="grid grid-cols-3 gap-6 pt-6 border-t border-ink/10">
-          <div>
-            <p class="font-display text-3xl font-bold text-ink">40+</p>
-            <p class="text-xs text-ink/60 mt-1">Products Shipped</p>
-          </div>
-          <div>
-            <p class="font-display text-3xl font-bold text-ink">99.8%</p>
-            <p class="text-xs text-ink/60 mt-1">Lighthouse Performance</p>
-          </div>
-          <div>
-            <p class="font-display text-3xl font-bold text-ink">6–10w</p>
-            <p class="text-xs text-ink/60 mt-1">Typical Sprint Cycle</p>
-          </div>
+
+      <!-- Create -->
+      <div class="group g-create">
+        <header>
+          <span class="tag">Create</span>
+          <p>Design that looks consistent and gives people a clear next step.</p>
+        </header>
+        <div class="items" style="display:contents">
+          <article class="svc">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></span>
+            <h3>Web design</h3>
+            <p>Fast, clear websites designed around what your visitors need to do, and structured so search engines can find them.</p>
+            <ul class="chips"><li>Site design</li><li>Landing pages</li><li>Content layout</li></ul>
+          </article>
+          <article class="svc">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20l7-7-4-4-7 7v4zM14 6l4 4"/></svg></span>
+            <h3>Graphic design</h3>
+            <p>Logos, brand kits, social graphics and print material that look the same everywhere your business appears.</p>
+            <ul class="chips"><li>Brand identity</li><li>Social graphics</li><li>Print</li></ul>
+          </article>
+        </div>
+      </div>
+
+      <!-- Build & grow -->
+      <div class="group g-build">
+        <header>
+          <span class="tag">Build &amp; grow</span>
+          <p>Software made to your requirements, and campaigns that reach the right people.</p>
+        </header>
+        <div class="items" style="display:contents">
+          <article class="svc">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+            <h3>Custom project development</h3>
+            <p>Websites and applications built to your requirements, from client portals to internal tools that replace spreadsheets.</p>
+            <ul class="chips"><li>Web apps</li><li>Integrations</li><li>Automation</li></ul>
+            <a class="more" href="#custom">How projects are scoped &rarr;</a>
+          </article>
+          <article class="svc">
+            <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 001 1h3l6 4V6L7 10H4a1 1 0 00-1 1zM17 9a4 4 0 010 6"/></svg></span>
+            <h3>Social media advertising</h3>
+            <p>Paid campaigns on social platforms, aimed with audience insight and measured against the goals you set.</p>
+            <ul class="chips"><li>Campaign setup</li><li>Ad creative</li><li>Performance reports</li></ul>
+          </article>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- Contact / CTA -->
-  <section id="contact" class="max-w-7xl mx-auto px-6 md:px-12 py-24">
-    <div class="rounded-3xl bg-ink text-paper p-10 md:p-16 grid md:grid-cols-2 gap-12 items-center">
-      <div>
-        <span class="text-xs font-semibold uppercase tracking-widest text-accent">04 / Inquire</span>
-        <h2 class="font-display text-3xl md:text-5xl font-bold mt-3 mb-5">
-          Have a project in mind?
-        </h2>
-        <p class="text-paper/70 leading-relaxed mb-6">
-          Tell us about your timeline, goals, and what you're building. We respond to all inquiries within one business day.
-        </p>
-        <p class="text-sm text-paper/60">Direct: <a href="mailto:hello@signalandform.studio" class="underline hover:text-paper">hello@signalandform.studio</a></p>
+<!-- ============ DATA THREAD ============ -->
+<section class="dark" id="data">
+  <div class="wrap thread">
+    <div>
+      <span class="eyebrow">Why data comes first</span>
+      <h2>Good design and good code still miss without the right target.</h2>
+      <p class="lead">Analysis is the thread that runs through everything we do. Before a page is designed, an advert is bought or a feature is built, we look at the data to find out who you are reaching, what they do, and where the opportunity is.</p>
+      <div class="pull">That is why a studio with analysts, designers and developers in one team gives you a plan that fits together, not three separate quotes.</div>
+    </div>
+    <div class="decides">
+      <span class="tiny">What the analysis decides</span>
+      <h3>One set of numbers, four better decisions.</h3>
+      <ul>
+        <li><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div><b>Social media advertising</b><span>Which audiences and messages deserve the budget.</span></div></li>
+        <li><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div><b>Web and graphic design</b><span>Which pages, offers and visuals should lead.</span></div></li>
+        <li><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div><b>Custom development</b><span>Which features are worth building first.</span></div></li>
+        <li><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><div><b>Consultancy</b><span>Where to invest next, and what to leave alone.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CUSTOM DEVELOPMENT ============ -->
+<section class="band" id="custom">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Custom project development</span>
+      <h2>Built around your requirements, not a template.</h2>
+      <p>Every custom website or application starts with what you need it to do. We write those requirements down with you, agree the scope, and build to that agreement.</p>
+    </div>
+    <div class="custom-grid">
+      <ol class="steps">
+        <li><div><h3>Brief</h3><p>You tell us the problem, who will use the solution, and what success looks like. We ask questions until it is clear.</p></div></li>
+        <li><div><h3>Requirements and scope</h3><p>We turn the brief into a written list of requirements, with the data and design work that informs them. You approve it before anything is built.</p></div></li>
+        <li><div><h3>Build and review</h3><p>We build in stages and show working progress, so changes are cheap and nothing arrives as a surprise.</p></div></li>
+        <li><div><h3>Launch and handover</h3><p>We launch, document what we built and show your team how to use it. Support after launch can be agreed as part of the scope.</p></div></li>
+      </ol>
+      <aside class="examples">
+        <h3>What clients typically ask for</h3>
+        <p class="note">Examples of project types, not a fixed menu.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Booking and quote request portals</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Client dashboards and live reports</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Internal tools that replace spreadsheets</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Online shops and catalogues</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>Connections between the tools you already use</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ENQUIRY ============ -->
+<section class="enquire" id="enquire">
+  <div class="wrap">
+    <div class="enq-grid">
+      <div class="enq-copy">
+        <span class="eyebrow" style="color:#0A0929">Start a project</span>
+        <h2>Tell us what you are trying to get done.</h2>
+        <p>A few details are enough. Build your brief here, copy it, and send it to us. We will reply with questions and a proposed scope.</p>
+        <ul>
+          <li>No fixed packages: scope follows your needs</li>
+          <li>Analysis, creative and build in one conversation</li>
+          <li>A written scope before work begins</li>
+        </ul>
+        <span class="addr">hello@deonix.example</span>
       </div>
 
-      <form onsubmit="handleSubmit(event)" class="space-y-4">
-        <div>
-          <label class="block text-xs uppercase tracking-wider text-paper/60 mb-1.5">Name</label>
-          <input type="text" required placeholder="Alex Rivera" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-paper placeholder:text-paper/40 focus:outline-none focus:border-accent" />
+      <form class="card" id="briefForm" novalidate>
+        <div class="two">
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" type="text" autocomplete="name" placeholder="Thandi Mokoena"></div>
+          <div class="field"><label for="f-org">Business or organisation</label><input id="f-org" type="text" autocomplete="organization" placeholder="Mokoena Logistics"></div>
         </div>
-        <div>
-          <label class="block text-xs uppercase tracking-wider text-paper/60 mb-1.5">Work Email</label>
-          <input type="email" required placeholder="alex@company.com" class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-paper placeholder:text-paper/40 focus:outline-none focus:border-accent" />
+        <fieldset>
+          <legend>What do you need help with?</legend>
+          <div class="pickrow">
+            <label class="pick"><input type="checkbox" name="svc" value="Data analysis"><span>Data analysis</span></label>
+            <label class="pick"><input type="checkbox" name="svc" value="Web design"><span>Web design</span></label>
+            <label class="pick"><input type="checkbox" name="svc" value="Graphic design"><span>Graphic design</span></label>
+            <label class="pick"><input type="checkbox" name="svc" value="Custom development"><span>Custom development</span></label>
+            <label class="pick"><input type="checkbox" name="svc" value="Social media advertising"><span>Social media advertising</span></label>
+            <label class="pick"><input type="checkbox" name="svc" value="Data-driven consultancy"><span>Consultancy</span></label>
+          </div>
+        </fieldset>
+        <div class="field"><label for="f-need">What are you trying to achieve?</label><textarea id="f-need" placeholder="For example: we take orders by phone and want customers to book online, and we want to know which areas bring the most repeat business."></textarea></div>
+        <div class="two">
+          <div class="field"><label for="f-when">When do you need it?</label>
+            <select id="f-when"><option>As soon as possible</option><option>Within 1 to 3 months</option><option>Within 3 to 6 months</option><option>Not sure yet</option></select>
+          </div>
+          <div class="field"><label for="f-mail">Your email</label><input id="f-mail" type="email" autocomplete="email" placeholder="you@business.co.za"></div>
         </div>
-        <div>
-          <label class="block text-xs uppercase tracking-wider text-paper/60 mb-1.5">Project Brief</label>
-          <textarea rows="3" required placeholder="Scope, timeline, and goals..." class="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-paper placeholder:text-paper/40 focus:outline-none focus:border-accent"></textarea>
+        <div class="actions">
+          <button class="btn primary" type="submit">Build my brief <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+          <span class="status" id="status" role="status"></span>
         </div>
-        <button type="submit" class="w-full py-3.5 bg-accent text-paper font-medium rounded-full hover:opacity-90 transition-opacity">
-          Send Inquiry
-        </button>
-        <p id="form-status" class="text-xs text-emerald-400 hidden pt-1">
-          Thanks — your inquiry has been recorded. We'll be in touch shortly.
-        </p>
+        <div class="out" id="out" hidden>
+          <p>Your brief is ready. Copy it and email it to <b>hello@deonix.example</b>.</p>
+          <textarea id="briefText" readonly aria-label="Your project brief"></textarea>
+          <div><button class="btn" type="button" id="copyBtn">Copy brief</button></div>
+        </div>
       </form>
     </div>
-  </section>
+  </div>
+</section>
+</main>
 
-  <!-- Footer -->
-  <footer class="border-t border-ink/10 py-10">
-    <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink/60">
-      <p class="font-display font-bold text-ink uppercase">Signal & Form Studio</p>
-      <p>© 2026 Signal & Form. All rights reserved.</p>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#FF9F43" stroke-width="6"/><circle cx="20" cy="20" r="7" fill="none" stroke="#E4707E" stroke-width="4"/></svg>
+        <span>Deonix</span>
+      </a>
+      <nav aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#data">Why data first</a>
+        <a href="#custom">Custom projects</a>
+        <a href="#enquire">Start a project</a>
+      </nav>
+      <small>&copy; <span id="yr">2026</span> Deonix. Data analysis, web design, graphic design, custom development, social media advertising and consultancy.</small>
     </div>
-  </footer>
+  </div>
+</footer>
 
-  <script>
-    function handleSubmit(e) {
-      e.preventDefault();
-      document.getElementById('form-status').classList.remove('hidden');
-      e.target.reset();
-    }
-  </script>
+<script src="script.js"></script>
 </body>
 </html>
