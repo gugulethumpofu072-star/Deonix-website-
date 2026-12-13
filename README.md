@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Deonix
 
-## Getting Started
+Website for Deonix, a digital services studio offering data analysis, web design, graphic design, custom project development, social media advertising and data-driven consultancy.
 
-First, run the development server:
+The live site is a plain HTML, CSS and JavaScript site in the `deonix-site` folder. It has no build step.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Project structure
+
+```
+deonix-site/
+  index.html     Page content and text
+  styles.css     Design: fonts, colours and layout
+  script.js      Enquiry form (builds a copyable project brief)
+wrangler.jsonc   Cloudflare deployment settings
+CNAME            Custom domain
+app/             Next.js starter files (not used by the live site)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Preview locally
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Open `deonix-site/index.html` in your browser.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To preview with a local server instead, run this from the project root:
 
-## Learn More
+```
+npx serve deonix-site
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Customising
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Text and labels:** edit `deonix-site/index.html`.
+- **Fonts:** change `--f-display` (headings) and `--f-body` (text) at the top of `deonix-site/styles.css`, then update the Google Fonts `<link>` near the top of `index.html` to load the same fonts.
+- **Colours:** every colour is a variable at the top of `styles.css`. Changing a value there updates the whole site.
+- **Contact email:** replace `hello@deonix.example` in `index.html` (it appears twice) with the real address.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Enquiry form
 
-## Deploy on Vercel
+The form builds a project brief that the visitor copies and emails to you. It does not send anything on its own, so it works on any static host. To receive enquiries automatically, connect the form to a form service or your own backend and replace the submit handler in `script.js`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Deploying
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The site is deployed to Cloudflare with Wrangler. `wrangler.jsonc` points at the `deonix-site` folder, so no build command is needed.
+
+```
+npx wrangler login
+npx wrangler deploy
+```
+
+If the project is connected to Git in the Cloudflare dashboard, set the build command to empty and the output directory to `deonix-site`, so the host does not run `npm run build`.
+
+## About the Next.js files
+
+This repository was started from `create-next-app`, and the `app` folder, `next.config.ts` and `package.json` are left over from that. The live site does not use them. They can be removed once you are sure you will not use Next.js.
