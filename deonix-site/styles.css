@@ -69,70 +69,70 @@ a { color: inherit; }
 .eyebrow::before { content: ""; width: 28px; height: 4px; border-radius: 4px; background: var(--accent); }
 .hero .eyebrow, .dark .eyebrow { color: var(--ember-soft); }
 
-/* Logo */
+/* Logo (3D): brain mark stacked above the DEONIX wordmark.
+   D, E, N and I are white; O and X share the same ember orange. */
 .deonix-3d-brand {
   display: inline-flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 6px;
   text-decoration: none;
-  gap: 2px;
-  perspective: 600px;
+  perspective: 700px;
   transition: transform 0.25s ease;
 }
-
-.deonix-3d-brand:hover {
-  transform: translateY(-2px);
-}
+.deonix-3d-brand:hover { transform: translateY(-2px); }
 
 .deonix-3d-icon {
   display: flex;
   align-items: center;
   justify-content: center;
-  transform: rotateX(8deg);
+  transform: rotateX(6deg);
   transition: transform 0.3s ease;
 }
+.deonix-3d-brand:hover .deonix-3d-icon { transform: rotateX(0deg) scale(1.05); }
 
-.deonix-3d-brand:hover .deonix-3d-icon {
-  transform: rotateX(0deg) scale(1.04);
+.mark3d {
+  width: 80px;
+  height: 72px;
+  overflow: visible;
+  filter: drop-shadow(0 8px 8px rgba(0, 0, 0, 0.45)) drop-shadow(0 0 16px rgba(245, 160, 74, 0.16));
 }
 
 .deonix-3d-text {
   font-family: 'Montserrat', 'Inter', system-ui, -apple-system, sans-serif;
   font-weight: 800;
-  font-size: 1.55rem;
-  letter-spacing: 0.14em;
+  font-size: 1.8rem;
+  letter-spacing: 0.2em;
+  margin-right: -0.2em; /* cancels the trailing letter-space so the word stays centred */
   line-height: 1;
   display: flex;
   align-items: center;
-  /* Subtle 3D tilt */
-  transform: rotateX(10deg);
 }
+.deonix-3d-text span { display: inline-block; }
 
-/* White 3D Extruded Letters (D, E, N, I) */
+/* White extruded letters (D, E, N, I) */
 .letter-white {
-  background: linear-gradient(180deg, #ffffff 0%, #e5e7eb 65%, #cbd5e1 100%);
+  background: linear-gradient(180deg, #FFFFFF 0%, #EEF0FA 55%, #C9CFE6 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  /* Layered 3D depth + ambient drop shadow */
-  filter: drop-shadow(0 1px 0 #94a3b8)
-          drop-shadow(0 2px 0 #64748b)
-          drop-shadow(0 3px 0 #475569)
-          drop-shadow(0 5px 6px rgba(0, 0, 0, 0.75));
+  color: transparent;
+  filter: drop-shadow(1px 1px 0 #8F98BD)
+          drop-shadow(2px 2px 0 #5F689A)
+          drop-shadow(0 6px 6px rgba(0, 0, 0, 0.55));
 }
 
-/* Matching Orange 3D Extruded Letters (O and X) */
+/* Orange extruded letters (O and X): one colour for both */
 .letter-orange {
-  background: linear-gradient(180deg, #ffb469 0%, #f78d2b 55%, #d96b11 100%);
+  background: linear-gradient(180deg, #FFC58E 0%, #F5A04A 55%, #D9731F 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  /* Layered burnt-orange 3D depth + ambient drop shadow */
-  filter: drop-shadow(0 1px 0 #b85309)
-          drop-shadow(0 2px 0 #913f04)
-          drop-shadow(0 3px 0 #6b2d02)
-          drop-shadow(0 5px 6px rgba(0, 0, 0, 0.75));
+  color: transparent;
+  filter: drop-shadow(1px 1px 0 #B85309)
+          drop-shadow(2px 2px 0 #8A3C04)
+          drop-shadow(0 6px 6px rgba(0, 0, 0, 0.55));
 }
 
 /* Buttons */
@@ -317,9 +317,9 @@ fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: .5rem; min-widt
 /* Footer */
 footer { background: linear-gradient(105deg, var(--navy-deep), #15135C 60%, var(--royal)); color: #D3D1F3; padding-block: 3rem calc(2.2rem + env(safe-area-inset-bottom, 0px)); }
 .foot { display: flex; flex-wrap: wrap; gap: 1.5rem 3rem; align-items: center; justify-content: space-between; }
-.foot-brand { display: flex; flex-direction: column; gap: .6rem; }
+.foot-brand { display: flex; flex-direction: column; align-items: center; gap: .9rem; }
 footer .brand { color: #fff; }
-.tagline { font-size: .88rem; letter-spacing: .03em; color: #C9C7EE; padding-left: calc(62px + .85rem); }
+.tagline { font-size: .88rem; letter-spacing: .03em; color: #C9C7EE; text-align: center; }
 footer nav { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-weight: 600; font-size: .9rem; }
 footer nav a { text-decoration: none; }
 footer nav a:hover { color: var(--ember); }
@@ -344,9 +344,8 @@ footer small { display: block; width: 100%; font-size: .8rem; color: #A9A6D8; bo
   .hero { padding-bottom: 5.5rem; }
   .hero-grid { margin-top: 2.4rem; }
   .stage { min-height: 580px; }
-  .mark { width: 46px; height: 42px; }
-  .wm { font-size: 1.3rem; }
-  .tagline { padding-left: calc(46px + .85rem); }
+  .mark3d { width: 62px; height: 56px; }
+  .deonix-3d-text { font-size: 1.3rem; }
   .hero-card { left: 0; right: 0; top: 11%; padding: 1.7rem 1.4rem 1.5rem; }
   .ring.a { width: 96px; height: 96px; border-width: 10px; left: -4px; }
   .ring.a i { width: 44px; height: 44px; border-width: 6px; }
