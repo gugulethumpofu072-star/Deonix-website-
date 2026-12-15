@@ -70,13 +70,70 @@ a { color: inherit; }
 .hero .eyebrow, .dark .eyebrow { color: var(--ember-soft); }
 
 /* Logo */
-.brand { display: inline-flex; align-items: center; gap: .85rem; text-decoration: none; color: inherit; }
-.mark { width: 62px; height: 56px; flex: none; --sw: 4.2; }
-.wm { display: inline-flex; align-items: center; gap: .04em; font-family: var(--f-logo); font-weight: 800; font-size: 1.65rem; letter-spacing: .07em; line-height: 1; }
-.wm .x { height: .72em; width: .72em; margin-left: .05em; overflow: visible; }
-.wm .x path { fill: none; stroke-width: 9; }
-.wm .x .x1 { stroke: currentColor; }
-.wm .x .x2 { stroke: var(--ember); }
+.deonix-3d-brand {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  gap: 2px;
+  perspective: 600px;
+  transition: transform 0.25s ease;
+}
+
+.deonix-3d-brand:hover {
+  transform: translateY(-2px);
+}
+
+.deonix-3d-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotateX(8deg);
+  transition: transform 0.3s ease;
+}
+
+.deonix-3d-brand:hover .deonix-3d-icon {
+  transform: rotateX(0deg) scale(1.04);
+}
+
+.deonix-3d-text {
+  font-family: 'Montserrat', 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 800;
+  font-size: 1.55rem;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  /* Subtle 3D tilt */
+  transform: rotateX(10deg);
+}
+
+/* White 3D Extruded Letters (D, E, N, I) */
+.letter-white {
+  background: linear-gradient(180deg, #ffffff 0%, #e5e7eb 65%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  /* Layered 3D depth + ambient drop shadow */
+  filter: drop-shadow(0 1px 0 #94a3b8)
+          drop-shadow(0 2px 0 #64748b)
+          drop-shadow(0 3px 0 #475569)
+          drop-shadow(0 5px 6px rgba(0, 0, 0, 0.75));
+}
+
+/* Matching Orange 3D Extruded Letters (O and X) */
+.letter-orange {
+  background: linear-gradient(180deg, #ffb469 0%, #f78d2b 55%, #d96b11 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  /* Layered burnt-orange 3D depth + ambient drop shadow */
+  filter: drop-shadow(0 1px 0 #b85309)
+          drop-shadow(0 2px 0 #913f04)
+          drop-shadow(0 3px 0 #6b2d02)
+          drop-shadow(0 5px 6px rgba(0, 0, 0, 0.75));
+}
 
 /* Buttons */
 .btn {
